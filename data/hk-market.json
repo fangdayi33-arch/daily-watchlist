@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T02:09:46.171206+00:00",
-  "count": 14,
+  "generated_at": "2026-12-25T16:04:26.079597+00:00",
+  "count": 17,
   "data": [
     {
       "ticker": "0700",
@@ -47,7 +47,7 @@
       "high": 176.10000610351562,
       "low": 176.10000610351562,
       "volume": 0,
-      "market_cap": 563660587008,
+      "market_cap": 563652329472,
       "currency": "HKD"
     },
     {
@@ -159,6 +159,42 @@
       "currency": "HKD"
     },
     {
+      "ticker": "2800",
+      "name": "TRACKER FUND",
+      "price": 22.860000610351562,
+      "change_pct": 0.35,
+      "open": 22.860000610351562,
+      "high": 22.860000610351562,
+      "low": 22.860000610351562,
+      "volume": 0,
+      "market_cap": null,
+      "currency": "HKD"
+    },
+    {
+      "ticker": "2823",
+      "name": "ISHARES A50",
+      "price": 14.15999984741211,
+      "change_pct": -0.21,
+      "open": 14.15999984741211,
+      "high": 14.15999984741211,
+      "low": 14.15999984741211,
+      "volume": 0,
+      "market_cap": null,
+      "currency": "HKD"
+    },
+    {
+      "ticker": "7500",
+      "name": "FI2 CSOP HSI",
+      "price": 2.0160000324249268,
+      "change_pct": -0.49,
+      "open": 2.0160000324249268,
+      "high": 2.0160000324249268,
+      "low": 2.0160000324249268,
+      "volume": 0,
+      "market_cap": null,
+      "currency": "HKD"
+    },
+    {
       "ticker": "0726",
       "name": "DIT GROUP",
       "price": 0.023000000044703484,
@@ -171,5 +207,5 @@
       "currency": "HKD"
     }
   ],
-  "errors": "4 tickers failed: 0011.HK, 2800.HK, 2823.HK, 7500.HK"
+  "errors": "1 tickers failed: 0011.HK"
 }
