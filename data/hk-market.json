@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T02:27:15.892865+00:00",
-  "count": 14,
+  "generated_at": "2027-01-01T16:59:16.113085+00:00",
+  "count": 17,
   "data": [
     {
       "ticker": "0700",
@@ -47,7 +47,7 @@
       "high": 173.3000030517578,
       "low": 173.3000030517578,
       "volume": 0,
-      "market_cap": 556563234816,
+      "market_cap": 556555370496,
       "currency": "HKD"
     },
     {
@@ -95,7 +95,7 @@
       "high": 56.599998474121094,
       "low": 56.599998474121094,
       "volume": 0,
-      "market_cap": 155266580480,
+      "market_cap": 155260633088,
       "currency": "HKD"
     },
     {
@@ -107,7 +107,7 @@
       "high": 122.19999694824219,
       "low": 122.19999694824219,
       "volume": 0,
-      "market_cap": 2086470811648,
+      "market_cap": 2086392954880,
       "currency": "HKD"
     },
     {
@@ -155,7 +155,43 @@
       "high": 8.114999771118164,
       "low": 8.114999771118164,
       "volume": 0,
-      "market_cap": 2911839191040,
+      "market_cap": 2998020603904,
+      "currency": "HKD"
+    },
+    {
+      "ticker": "2800",
+      "name": "TRACKER FUND",
+      "price": 22.899999618530273,
+      "change_pct": -0.09,
+      "open": 22.899999618530273,
+      "high": 22.899999618530273,
+      "low": 22.899999618530273,
+      "volume": 0,
+      "market_cap": null,
+      "currency": "HKD"
+    },
+    {
+      "ticker": "2823",
+      "name": "ISHARES A50",
+      "price": 14.40999984741211,
+      "change_pct": -1.17,
+      "open": 14.40999984741211,
+      "high": 14.40999984741211,
+      "low": 14.40999984741211,
+      "volume": 0,
+      "market_cap": null,
+      "currency": "HKD"
+    },
+    {
+      "ticker": "7500",
+      "name": "FI2 CSOP HSI",
+      "price": 2.01200008392334,
+      "change_pct": 0.2,
+      "open": 2.01200008392334,
+      "high": 2.01200008392334,
+      "low": 2.01200008392334,
+      "volume": 0,
+      "market_cap": null,
       "currency": "HKD"
     },
     {
@@ -171,5 +207,5 @@
       "currency": "HKD"
     }
   ],
-  "errors": "4 tickers failed: 0011.HK, 2800.HK, 2823.HK, 7500.HK"
+  "errors": "1 tickers failed: 0011.HK"
 }
