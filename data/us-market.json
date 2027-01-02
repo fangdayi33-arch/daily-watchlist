@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T16:59:09.529663+00:00",
-  "count": 28,
+  "generated_at": "2027-01-02T02:25:10.914542+00:00",
+  "count": 27,
   "data": [
     {
       "ticker": "SPY",
@@ -84,18 +84,6 @@
       "low": 133.91000366210938,
       "volume": 140789800,
       "market_cap": 3236400201728,
-      "currency": "USD"
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "price": 703.1300048828125,
-      "change_pct": -0.29,
-      "open": 704.0900268554688,
-      "high": 705.0499877929688,
-      "low": 693.25,
-      "volume": 14051700,
-      "market_cap": 1797369888768,
       "currency": "USD"
     },
     {
@@ -338,5 +326,6 @@
       "market_cap": 1247114035200,
       "currency": "USD"
     }
-  ]
+  ],
+  "errors": "1 tickers failed: META"
 }
